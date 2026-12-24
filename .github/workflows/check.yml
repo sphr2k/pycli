@@ -2,7 +2,7 @@ name: Checks
 on: [push, pull_request]
 jobs:
   check:
-    runs-on: groundbox-2vcpu
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
